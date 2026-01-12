@@ -115,7 +115,7 @@ const Applyformmain = () => {
         <button
           type="submit"
           disabled={loading}
-          className={`w-full py-3 rounded-full text-dark font-semibold transition
+          className={`w-full py-3 rounded-full text-white font-semibold transition
             ${
               loading
                 ? "bg-gray-600 cursor-not-allowed"
