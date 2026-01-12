@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
             </a>
         </div>
         <div className="mt-8 text-sm text-gray-500">
-          <p>&copy; 2025 Bigboxx Professional Academy. All rights reserved.</p>
+          <p>&copy; 2026 Bigboxx Professional Academy. All rights reserved.</p>
         </div>
       </div>
     </footer>

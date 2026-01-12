@@ -1,4 +1,5 @@
 import React from 'react';
+import Applyformmain from "@/components/Applyformmain"
 
 const degreeOptions = [
     { value: 'be', label: 'B.E./B.Tech' },
@@ -54,7 +55,7 @@ const Hero: React.FC = () => {
             </div>
           </div>
           <div className="bg-white p-8 rounded-lg shadow-2xl border border-gray-200">
-            <form action="#" method="POST" className="space-y-6">
+            {/* <form action="#" method="POST" className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
                 <div>
                   <label htmlFor="full-name" className="block text-sm font-medium text-gray-700">Full Name *</label>
@@ -118,7 +119,8 @@ const Hero: React.FC = () => {
                   Submit
                 </button>
               </div>
-            </form>
+            </form> */}
+            <Applyformmain/>
           </div>
         </div>
       </div>
