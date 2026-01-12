@@ -12,7 +12,7 @@ const CTA: React.FC = () => {
                         Whether you're a designer, developer, or product professional, if you're ready to create AI-augmented interfaces, this is your moment.
                     </p>
                     <div className="mt-8">
-                        <a href="https://form.typeform.com/to/Qy3JMSDJ" className="relative inline-block px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-600 hover:bg-green-700 transition-transform hover:scale-105 shadow-lg shadow-green-500/20">
+                        <a href="tel:8427123322" className="relative inline-block px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-600 hover:bg-green-700 transition-transform hover:scale-105 shadow-lg shadow-green-500/20">
                            Apply Now
                         </a>
                     </div>
