@@ -19,7 +19,7 @@ const AboutSection: React.FC = () => {
 
       {/* IMAGE SECTION */}
       <div className="relative">
-        <div className="absolute top-0 left-0 w-[420px] h-[420px] border-4 border-green-500 rounded-2xl shadow-2xl"></div>
+        <div className="absolute top-0 left-0 border-4 border-green-500 rounded-2xl shadow-2xl"></div>
 
         <img 
           src="./public/images/about.png"  
