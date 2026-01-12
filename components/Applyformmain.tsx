@@ -70,7 +70,7 @@ const Applyformmain = () => {
         <input
           type="text"
           placeholder="Name"
-          className="w-full px-4 py-3 rounded-xl bg-neutral-450 border border-white/10 text-white"
+          className="w-full px-4 py-3 rounded-xl bg-neutral-450 border border-white/10 text-dark"
           value={name}
           onChange={(e) => setName(e.target.value)}
           required
@@ -79,7 +79,7 @@ const Applyformmain = () => {
         <input
           type="email"
           placeholder="Email"
-          className="w-full px-4 py-3 rounded-xl bg-neutral-450 border border-white/10 text-white"
+          className="w-full px-4 py-3 rounded-xl bg-neutral-450 border border-white/10 text-dark"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
@@ -88,7 +88,7 @@ const Applyformmain = () => {
         <input
           type="tel"
           placeholder="Phone"
-          className="w-full px-4 py-3 rounded-xl bg-neutral-450 border border-white/10 text-white"
+          className="w-full px-4 py-3 rounded-xl bg-neutral-450 border border-white/10 text-dark"
           value={phone}
           onChange={(e) => setPhone(e.target.value)}
           required
@@ -115,7 +115,7 @@ const Applyformmain = () => {
         <button
           type="submit"
           disabled={loading}
-          className={`w-full py-3 rounded-full text-white font-semibold transition
+          className={`w-full py-3 rounded-full text-dark font-semibold transition
             ${
               loading
                 ? "bg-gray-600 cursor-not-allowed"
