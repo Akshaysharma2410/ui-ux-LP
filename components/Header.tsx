@@ -15,7 +15,8 @@ const Header: React.FC = () => {
               <PhoneIcon className="h-5 w-5 mr-2 text-green-600" />
              <span className="ml-2 font-extrabold " > 8427123322 </span>
             </a>
-            <a href="https://form.typeform.com/to/Qy3JMSDJ" className="px-5 py-2.5 border border-transparent text-sm font-medium rounded-md text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition-transform hover:scale-105">
+            <a href="https://api.whatsapp.com/send?phone=918427123322&text=Hello%20BigBoxx%20Academy%2C%20I%20am%20interested%20in%20the%20UI%20UX%20Design%20Course.%20Please%20share%20course%20details%2C%20fees%2C%20duration%2C%20and%20placement%20support.
+" className="px-5 py-2.5 border border-transparent text-sm font-medium rounded-md text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition-transform hover:scale-105">
               Apply Now
             </a>
           </div>
