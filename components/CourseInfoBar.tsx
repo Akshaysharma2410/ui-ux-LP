@@ -11,7 +11,7 @@ export default function CourseInfoSection() {
 
   return (
     <div className="w-full flex justify-center py-8">
-      <div className="bg-white/90 backdrop-blur-sm rounded-3xl shadow-md border border-gray-200 flex overflow-hidden">
+      <div className="bg-white/90 backdrop-blur-sm rounded-3xl shadow-md border border-gray-200 lg:flex overflow-hidden">
         {data.map((item, index) => (
           <div
             key={index}
