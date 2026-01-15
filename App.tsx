@@ -22,6 +22,7 @@ import VideoSection from './components/VideoSection';
 import CTA from './components/CTA';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
+import FloatingButtons from './components/FloatingButtons';
 
 const App: React.FC = () => {
   return (
@@ -80,6 +81,8 @@ const App: React.FC = () => {
             <FAQ />
         </div>
       </main>
+    <FloatingButtons />
+
       <Footer />
     </div>
   );
